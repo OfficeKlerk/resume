@@ -10,7 +10,7 @@
 
 </div>
 
-📄 **[Открыть резюме (PDF)](Slobodyan_Leontiy_CPP.pdf)**
+📄 **Резюме (PDF):** [C++ разработчик](Slobodyan_Leontiy_CPP.pdf) · [.NET разработчик](Slobodyan_Leontiy_NET.pdf)
 
 ## Проекты
 
