@@ -10,7 +10,7 @@
 
 </div>
 
-📄 **Резюме (PDF):** [C++ разработчик](Slobodyan_Leontiy_CPP.pdf) · [.NET разработчик](Slobodyan_Leontiy_NET.pdf)
+📄 **Резюме (PDF):** [C++ разработчик](Slobodyan_Leontiy_CPP.pdf) · [C++ backend-разработчик](Slobodyan_Leontiy_CPP_Backend.pdf) · [.NET разработчик](Slobodyan_Leontiy_NET.pdf)
 
 ## Проекты
 
